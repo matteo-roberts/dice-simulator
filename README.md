@@ -4,7 +4,7 @@ The simulation rolls and sums n pairs of six-sided die, and compares with probab
 Builtwith Python, numpy and matplotlib.
 
 ## Results
-![Simulated vs exact](images/distribution.png)
+![Simulated vs exact](images/bar.png)
 
 Bar graph shows the simulated (for 100,000 rolls) probabilities vs exact probabilities for each sum from 2 to 12.
 
